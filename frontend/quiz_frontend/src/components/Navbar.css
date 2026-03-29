@@ -1,0 +1,29 @@
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 50px;
+background:linear-gradient(90deg,#ca638c,#5d2b46,#6a11cb,#2575fc);
+color:white;
+font-weight:bold;
+font-size:30px;
+}
+
+.nav-links a{
+color:white;
+margin-left:15px;
+text-decoration:none;
+padding:8px 50px;
+border-radius:20px;
+background:rgba(255,255,255,0.2);
+backdrop-filter:blur(5px);
+transition:0.3s;
+font-weight:500;
+}
+
+.nav-links a:hover{
+background:white;
+color:#333;
+transform:scale(1.08);
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}

@@ -1,0 +1,24 @@
+.home{
+text-align:center;
+margin-top:100px;
+}
+.home h1{
+    color:red;
+    font-size: 60px;
+}
+
+.home select{
+padding:10px;
+margin:20px;
+border-radius: 10px;
+font-size: 20px;
+}
+
+.home button{
+padding:15px 20px;
+background:green;
+color:white;
+border:none;
+border-radius: 10px;
+font-size: 20px;
+}

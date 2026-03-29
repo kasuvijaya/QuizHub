@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: rgb(70, 53, 167);
+  margin: 0;
+  padding: 0;
+}
+
+.dashboard-container {
+  width: 400px;
+  margin: 100px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.dashboard-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.dashboard-container p {
+  font-size: 16px;
+  margin: 15px 0;
+}
+
+.action-btn,
+.logout-btn {
+  width: 80%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.action-btn {
+  background: #4caf50;
+  color: white;
+}
+
+.action-btn:hover {
+  background: #43a047;
+}
+
+.logout-btn {
+  background: #f44336;
+  color: white;
+}
+
+.logout-btn:hover {
+  background: #d32f2f;
+}

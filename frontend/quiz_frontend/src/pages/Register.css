@@ -1,0 +1,93 @@
+body{
+font-family:Arial, Helvetica, sans-serif;
+background:rgb(70, 53, 167);
+margin:0;
+padding:0;
+}
+
+.register{
+width:350px;
+margin:80px auto;
+padding:30px;
+background:white;
+border-radius:10px;
+box-shadow:0 4px 15px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.register h2{
+margin-bottom:20px;
+color:#333;
+}
+
+.register input{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:5px;
+font-size:14px;
+}
+
+.register input:focus{
+outline:none;
+border-color:#4CAF50;
+}
+
+/* Password field */
+
+.password-field{
+position:relative;
+width:100%;
+}
+
+.password-field input{
+width:100%;
+padding:10px;
+padding-right:40px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+/* Eye icon */
+.eye-icon{
+position:absolute;
+right:10px;
+top:50%;
+transform:translateY(-50%);
+cursor:pointer;
+font-size:18px;
+color:#555;
+}
+
+/* Register button */
+.register button{
+width:100%;
+padding:10px;
+margin-top:15px;
+background:#4CAF50;
+color:white;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+}
+
+.register button:hover{
+background:#43a047;
+}
+
+/* Login link */
+
+.login-link{
+margin-top:15px;
+font-size:14px;
+}
+
+.login-link span{
+color:#4CAF50;
+cursor:pointer;
+font-weight:bold;
+}
+
+/* Page background */

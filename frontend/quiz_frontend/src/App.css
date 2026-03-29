@@ -1,0 +1,39 @@
+/* App Layout Wrapper */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar Styling */
+.navbar {
+  background-color: #2e59d9;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h3 {
+  margin: 0;
+}
+
+.navbar button {
+  padding: 8px 15px;
+  background: white;
+  color: #2e59d9;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.navbar button:hover {
+  background: #f8f9fc;
+}
+
+/* Page Content Area */
+.page-content {
+  flex: 1;
+  padding: 20px;
+}
